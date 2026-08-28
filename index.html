@@ -59,6 +59,16 @@ article p { font-size:.94rem; }
 .eje.terra { background:var(--terra); }
 .eje.mostaza { background:var(--mostaza); }
 .eje-sub { font-weight:700; margin-bottom:8px; font-size:.86rem !important; opacity:.92; }
+.instr { display:flex; flex-direction:column; }
+.instr .boton { margin-top:auto; }
+.instr.destacada { background:var(--teal); color:var(--papel); }
+.instr.destacada .meta { color:var(--verde-claro); }
+.boton { display:inline-block; margin-top:16px; font-family:'Archivo Black',sans-serif; text-transform:uppercase;
+  font-size:.8rem; letter-spacing:.04em; background:var(--verde); color:var(--blanco); text-decoration:none;
+  padding:12px 20px; border:3px solid var(--teal); border-radius:4px; box-shadow:5px 5px 0 var(--teal); transition:.12s; }
+.boton:hover { transform:translate(2px,2px); box-shadow:3px 3px 0 var(--teal); }
+.instr.destacada .boton { border-color:var(--papel); box-shadow:5px 5px 0 var(--verde-claro); }
+.aviso { margin-top:22px; padding:18px 20px; background:var(--blanco); border-left:6px solid var(--verde); font-size:.92rem; }
 .cita { border-left:6px solid var(--verde); padding:6px 0 6px 20px; margin-top:26px; max-width:700px;
   font-family:'Archivo Black',sans-serif; font-size:1.1rem; line-height:1.35; text-transform:none; }
 .contacto { margin-top:30px; background:var(--teal); color:var(--papel); padding:30px; border-radius:4px; }
@@ -76,6 +86,7 @@ footer img { width:150px; }
 <nav><div class="navin">
   <button data-p="inicio" class="on">Inicio</button>
   <button data-p="modelo">Nuestro modelo</button>
+  <button data-p="escuelita">La Escuelita</button>
   <button data-p="proyectos">Proyectos</button>
   <button data-p="equipo">Equipo</button>
   <button data-p="contacto">Contacto</button>
@@ -155,6 +166,53 @@ footer img { width:150px; }
   <p class="parr">Ahí reside nuestra diferencia con otras organizaciones que trabajan por la democracia en la región: mientras la mayoría orienta sus esfuerzos hacia el sistema democrático, con sus instituciones, sus elecciones y sus marcos legales, nuestro trabajo se dirige al sujeto que hace posible ese sistema, puesto que una democracia solo existe en la medida en que existen personas capaces de ejercerla, deliberar en ella y disputarla, y esas capacidades se aprenden mediante procesos colectivos de formación.</p>
   <p class="parr">Llamamos capacidades democráticas a los cambios observables que la pedagogía política produce en las personas y en los colectivos: la comprensión crítica de las relaciones de poder, la deliberación con quienes piensan distinto, la organización y la acción colectiva, el cuidado de los procesos comunes, la producción de contranarrativas y la incidencia en los asuntos públicos.</p>
   <p class="cita">Existir para transformar: una democracia sostenida por sujetos políticos capaces de ejercerla y renovarla.</p>
+</section>
+
+<!-- ESCUELITA -->
+<section class="pag" id="escuelita">
+  <span class="tag">Cuarta edición · 2026</span>
+  <h2>La Escuelita</h2>
+  <p class="parr">La Escuela de Pedagogía Política para Existir en América Latina es un espacio de formación virtual y gratuita que desde 2023 reúne a personas de toda la región para analizar críticamente nuestras realidades, acompañar procesos de organización y construir juntas estrategias emancipadoras. La cuarta edición se desarrolla del 26 de septiembre al 14 de noviembre de 2026, en siete sesiones sabatinas de 9:00 a 11:00, hora de la Ciudad de México.</p>
+  <p class="parr">Concebimos la pedagogía política como una práctica crítica y colectiva que articula el pensamiento con la acción. Es también un espacio seguro y valiente: seguro, porque la dignidad de todas las personas es un valor no negociable; valiente, porque alentamos la crítica, el disenso, el debate y la creatividad política desde todas las perspectivas.</p>
+
+  <h2>Formularios de la edición</h2>
+  <p class="parr">Aquí encuentras todos los enlaces que vas a necesitar durante la Escuelita. Cada uno se abre en una pestaña nueva.</p>
+  <div class="grid g2">
+        <article class="instr destacada">
+          <p class="meta">Convocatoria abierta</p>
+          <h3>Registro a la edición 2026</h3>
+          <p>Si quieres participar en la cuarta edición de la Escuelita, este es el punto de entrada. La participación es gratuita y está abierta a personas de quince años en adelante de cualquier país de América Latina y el Caribe.</p>
+          <a class="boton" href="https://script.google.com/macros/s/AKfycbz6AZ5G294YrsprQxLTnMPwyfrbUNuFzLyhIxo5pswJSwoLVOeu_MbNT54469sL8K37/exec?form=pre" target="_blank" rel="noopener">Ir al registro</a>
+        </article>
+
+        <article class="instr">
+          <p class="meta">Antes de la primera sesión</p>
+          <h3>¿Cómo llegamos?</h3>
+          <p>Cuestionario de inicio que nos permite conocer el punto de partida del grupo. No es un examen: es un ejercicio de reflexión sobre cómo leemos hoy nuestra realidad política.</p>
+          <a class="boton" href="https://script.google.com/macros/s/AKfycbz6AZ5G294YrsprQxLTnMPwyfrbUNuFzLyhIxo5pswJSwoLVOeu_MbNT54469sL8K37/exec?form=pre" target="_blank" rel="noopener">Abrir formulario</a>
+        </article>
+
+        <article class="instr">
+          <p class="meta">Cada sábado, al terminar la sesión</p>
+          <h3>Pase de lista</h3>
+          <p>Registra tu asistencia y cuéntanos cómo estuvo la sesión. Toma dos minutos y es lo que nos permite ir ajustando la Escuelita sobre la marcha.</p>
+          <a class="boton" href="https://script.google.com/macros/s/AKfycbz6AZ5G294YrsprQxLTnMPwyfrbUNuFzLyhIxo5pswJSwoLVOeu_MbNT54469sL8K37/exec?form=sesion" target="_blank" rel="noopener">Abrir formulario</a>
+        </article>
+
+        <article class="instr">
+          <p class="meta">Antes de la clausura</p>
+          <h3>Trabajo final</h3>
+          <p>Espacio para enviar el material con el que te gradúas: un meme, una infografía, un reel, una pieza artística o cualquier formato que pueda circular en redes y parta de alguna de las sesiones.</p>
+          <a class="boton" href="https://script.google.com/macros/s/AKfycbz6AZ5G294YrsprQxLTnMPwyfrbUNuFzLyhIxo5pswJSwoLVOeu_MbNT54469sL8K37/exec?form=trabajo" target="_blank" rel="noopener">Abrir formulario</a>
+        </article>
+
+        <article class="instr">
+          <p class="meta">Al cerrar la edición</p>
+          <h3>¿Cómo salimos?</h3>
+          <p>Cuestionario de cierre que compara cómo llegaste y cómo te vas. Con él verificamos qué capacidades se fortalecieron a lo largo del proceso.</p>
+          <a class="boton" href="https://script.google.com/macros/s/AKfycbz6AZ5G294YrsprQxLTnMPwyfrbUNuFzLyhIxo5pswJSwoLVOeu_MbNT54469sL8K37/exec?form=post" target="_blank" rel="noopener">Abrir formulario</a>
+        </article></div>
+  <p class="aviso">Si eres participante, guarda esta página en tus favoritos: durante toda la edición vas a volver al pase de lista cada sábado.</p>
 </section>
 
 <!-- PROYECTOS -->
